@@ -6,7 +6,7 @@ import java.util.Set;
 
 //Set хранит: только уникальные значения /без порядка (HashSet)
 //Используй, когда: нужны уникальные значения, важна проверка contains()
-//нужно убрать дубликаты
+//нужно убрать дубликаты ---
 
 public class SetEx {
     Set<String> roles = new HashSet<String>(); //(CREATE)
